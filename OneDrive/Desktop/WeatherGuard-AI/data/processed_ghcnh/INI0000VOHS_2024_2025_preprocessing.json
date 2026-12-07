@@ -1,0 +1,68 @@
+{
+  "fit_partition": "train_only",
+  "train_fraction": 0.7,
+  "validation_fraction": 0.15,
+  "test_fraction": 0.15000000000000005,
+  "minimum_train_feature_availability_pct": 80.0,
+  "selected_features": [
+    "temperature_c",
+    "dew_point_c",
+    "relative_humidity_pct",
+    "wind_direction_sin",
+    "wind_direction_cos",
+    "altimeter_hpa",
+    "wind_speed_ms",
+    "visibility_km"
+  ],
+  "window_features": [
+    "temperature_c",
+    "dew_point_c",
+    "relative_humidity_pct",
+    "wind_direction_sin",
+    "wind_direction_cos",
+    "altimeter_hpa",
+    "wind_speed_ms",
+    "visibility_km",
+    "temperature_c__missing",
+    "dew_point_c__missing",
+    "relative_humidity_pct__missing",
+    "wind_direction_sin__missing",
+    "wind_direction_cos__missing",
+    "altimeter_hpa__missing",
+    "wind_speed_ms__missing",
+    "visibility_km__missing"
+  ],
+  "train_medians": {
+    "temperature_c": 26.0,
+    "dew_point_c": 19.0,
+    "relative_humidity_pct": 69.0,
+    "wind_direction_sin": 0.6427876096865393,
+    "wind_direction_cos": -0.17364817766693033,
+    "altimeter_hpa": 1013.0,
+    "wind_speed_ms": 3.1,
+    "visibility_km": 5.0
+  },
+  "scaler_mean": {
+    "temperature_c": 26.364025508866952,
+    "dew_point_c": 18.083952127194898,
+    "relative_humidity_pct": 64.93054948894907,
+    "wind_direction_sin": 0.23041186504568267,
+    "wind_direction_cos": -0.175451069386765,
+    "altimeter_hpa": 1012.7117148597886,
+    "wind_speed_ms": 3.615663492618154,
+    "visibility_km": 5.158215908098192
+  },
+  "scaler_scale": {
+    "temperature_c": 4.880211849396507,
+    "dew_point_c": 4.3796060205697325,
+    "relative_humidity_pct": 21.50128401261055,
+    "wind_direction_sin": 0.7756648607594326,
+    "wind_direction_cos": 0.4653278497362404,
+    "altimeter_hpa": 4.14421449279863,
+    "wind_speed_ms": 1.5106147684806837,
+    "visibility_km": 0.9879301543851623
+  },
+  "window_size_observations": 48,
+  "windows_do_not_cross_gaps_or_partitions": true,
+  "test_partition_used_for_fit_or_calibration": false
+}

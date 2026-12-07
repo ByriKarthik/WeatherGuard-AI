@@ -1,0 +1,9 @@
+{
+  "source": "NOAA NCEI Global Summary of the Day (GSOD)",
+  "source_url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2024/43128099999.csv",
+  "station_id": "43128099999",
+  "year": 2024,
+  "downloaded_at_utc": "2026-11-20T09:06:30.662049+00:00",
+  "content_type": "text/csv",
+  "byte_length": 83499
+}

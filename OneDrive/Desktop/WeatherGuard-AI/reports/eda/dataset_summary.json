@@ -1,0 +1,596 @@
+{
+  "row_count": 354,
+  "column_count": 42,
+  "date_min": "2024-01-01 00:00:00",
+  "date_max": "2024-12-31 00:00:00",
+  "expected_daily_observations": 366,
+  "absent_calendar_dates": 12,
+  "absent_calendar_date_examples": [
+    "2024-03-28",
+    "2024-03-29",
+    "2024-03-30",
+    "2024-03-31",
+    "2024-04-01",
+    "2024-05-01",
+    "2024-08-12",
+    "2024-11-18",
+    "2024-11-19",
+    "2024-11-20",
+    "2024-11-21",
+    "2024-12-01"
+  ],
+  "columns": {
+    "STATION": {
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "DATE": {
+      "dtype": "str",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "LATITUDE": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "LONGITUDE": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "ELEVATION": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "NAME": {
+      "dtype": "str",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "TEMP": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "TEMP_ATTRIBUTES": {
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "DEWP": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "DEWP_ATTRIBUTES": {
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "SLP": {
+      "dtype": "float64",
+      "missing_count": 244,
+      "missing_fraction": 0.6892655367231638
+    },
+    "SLP_ATTRIBUTES": {
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "STP": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "STP_ATTRIBUTES": {
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "VISIB": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "VISIB_ATTRIBUTES": {
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "WDSP": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "WDSP_ATTRIBUTES": {
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "MXSPD": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "GUST": {
+      "dtype": "float64",
+      "missing_count": 272,
+      "missing_fraction": 0.768361581920904
+    },
+    "MAX": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "MAX_ATTRIBUTES": {
+      "dtype": "str",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "MIN": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "MIN_ATTRIBUTES": {
+      "dtype": "str",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "PRCP": {
+      "dtype": "float64",
+      "missing_count": 10,
+      "missing_fraction": 0.02824858757062147
+    },
+    "PRCP_ATTRIBUTES": {
+      "dtype": "str",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "SNDP": {
+      "dtype": "float64",
+      "missing_count": 354,
+      "missing_fraction": 1.0
+    },
+    "FRSHTT": {
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "timestamp": {
+      "dtype": "datetime64[us]",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "temperature_c": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "dew_point_c": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "temperature_max_c": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "temperature_min_c": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "sea_level_pressure_hpa": {
+      "dtype": "float64",
+      "missing_count": 244,
+      "missing_fraction": 0.6892655367231638
+    },
+    "station_pressure_hpa": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "visibility_km": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "wind_speed_ms": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "wind_max_speed_ms": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    },
+    "wind_gust_ms": {
+      "dtype": "float64",
+      "missing_count": 272,
+      "missing_fraction": 0.768361581920904
+    },
+    "precipitation_mm": {
+      "dtype": "float64",
+      "missing_count": 199,
+      "missing_fraction": 0.5621468926553672
+    },
+    "snow_depth_mm": {
+      "dtype": "float64",
+      "missing_count": 354,
+      "missing_fraction": 1.0
+    },
+    "relative_humidity_pct": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_fraction": 0.0
+    }
+  },
+  "numeric_describe": {
+    "STATION": {
+      "count": 354.0,
+      "mean": 43128099999.0,
+      "std": 0.0,
+      "min": 43128099999.0,
+      "25%": 43128099999.0,
+      "50%": 43128099999.0,
+      "75%": 43128099999.0,
+      "max": 43128099999.0
+    },
+    "LATITUDE": {
+      "count": 354.0,
+      "mean": 17.452417,
+      "std": 0.0,
+      "min": 17.452417,
+      "25%": 17.452417,
+      "50%": 17.452417,
+      "75%": 17.452417,
+      "max": 17.452417
+    },
+    "LONGITUDE": {
+      "count": 354.0,
+      "mean": 78.46111099999999,
+      "std": 1.4230969169310725e-14,
+      "min": 78.461111,
+      "25%": 78.461111,
+      "50%": 78.461111,
+      "75%": 78.461111,
+      "max": 78.461111
+    },
+    "ELEVATION": {
+      "count": 354.0,
+      "mean": 530.96,
+      "std": 0.0,
+      "min": 530.96,
+      "25%": 530.96,
+      "50%": 530.96,
+      "75%": 530.96,
+      "max": 530.96
+    },
+    "TEMP": {
+      "count": 354.0,
+      "mean": 81.91016949152541,
+      "std": 5.889084200371617,
+      "min": 69.7,
+      "25%": 78.325,
+      "50%": 80.7,
+      "75%": 84.475,
+      "max": 98.6
+    },
+    "TEMP_ATTRIBUTES": {
+      "count": 354.0,
+      "mean": 17.584745762711865,
+      "std": 2.1672018402078113,
+      "min": 5.0,
+      "25%": 17.0,
+      "50%": 18.0,
+      "75%": 18.0,
+      "max": 24.0
+    },
+    "DEWP": {
+      "count": 354.0,
+      "mean": 65.20593220338984,
+      "std": 7.295382051008579,
+      "min": 42.9,
+      "25%": 59.6,
+      "50%": 67.15,
+      "75%": 71.5,
+      "max": 75.4
+    },
+    "DEWP_ATTRIBUTES": {
+      "count": 354.0,
+      "mean": 17.584745762711865,
+      "std": 2.1672018402078113,
+      "min": 5.0,
+      "25%": 17.0,
+      "50%": 18.0,
+      "75%": 18.0,
+      "max": 24.0
+    },
+    "SLP": {
+      "count": 110.0,
+      "mean": 1007.5781818181819,
+      "std": 4.2728367952176045,
+      "min": 999.6,
+      "25%": 1004.6,
+      "50%": 1007.0,
+      "75%": 1010.6750000000001,
+      "max": 1017.1
+    },
+    "SLP_ATTRIBUTES": {
+      "count": 354.0,
+      "mean": 1.4463276836158192,
+      "std": 2.232568755139898,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 4.0,
+      "max": 8.0
+    },
+    "STP": {
+      "count": 354.0,
+      "mean": 983.6771186440677,
+      "std": 24.29097482529716,
+      "min": 940.5,
+      "25%": 951.05,
+      "50%": 999.9,
+      "75%": 999.9,
+      "max": 999.9
+    },
+    "STP_ATTRIBUTES": {
+      "count": 354.0,
+      "mean": 1.4463276836158192,
+      "std": 2.232568755139898,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 4.0,
+      "max": 8.0
+    },
+    "VISIB": {
+      "count": 354.0,
+      "mean": 3.113276836158192,
+      "std": 0.4718944967495203,
+      "min": 1.6,
+      "25%": 2.8,
+      "50%": 3.1,
+      "75%": 3.4,
+      "max": 5.1
+    },
+    "VISIB_ATTRIBUTES": {
+      "count": 354.0,
+      "mean": 17.584745762711865,
+      "std": 2.1672018402078113,
+      "min": 5.0,
+      "25%": 17.0,
+      "50%": 18.0,
+      "75%": 18.0,
+      "max": 24.0
+    },
+    "WDSP": {
+      "count": 354.0,
+      "mean": 5.104237288135593,
+      "std": 2.2114072302199594,
+      "min": 0.2,
+      "25%": 3.6,
+      "50%": 4.4,
+      "75%": 6.3,
+      "max": 11.6
+    },
+    "WDSP_ATTRIBUTES": {
+      "count": 354.0,
+      "mean": 17.581920903954803,
+      "std": 2.171228483340841,
+      "min": 5.0,
+      "25%": 17.0,
+      "50%": 18.0,
+      "75%": 18.0,
+      "max": 24.0
+    },
+    "MXSPD": {
+      "count": 354.0,
+      "mean": 9.982203389830508,
+      "std": 3.138618938700281,
+      "min": 1.0,
+      "25%": 8.0,
+      "50%": 8.9,
+      "75%": 12.0,
+      "max": 20.0
+    },
+    "GUST": {
+      "count": 82.0,
+      "mean": 24.38170731707317,
+      "std": 3.8672135005657684,
+      "min": 18.1,
+      "25%": 22.0,
+      "50%": 24.1,
+      "75%": 26.0,
+      "max": 40.0
+    },
+    "MAX": {
+      "count": 354.0,
+      "mean": 91.56949152542373,
+      "std": 6.739253434261303,
+      "min": 75.0,
+      "25%": 87.1,
+      "50%": 90.0,
+      "75%": 95.0,
+      "max": 110.5
+    },
+    "MIN": {
+      "count": 354.0,
+      "mean": 72.3319209039548,
+      "std": 5.928977500662135,
+      "min": 50.0,
+      "25%": 69.3,
+      "50%": 73.4,
+      "75%": 75.2,
+      "max": 86.9
+    },
+    "PRCP": {
+      "count": 344.0,
+      "mean": 0.10482558139534884,
+      "std": 0.3644005002624142,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.01,
+      "max": 2.68
+    },
+    "SNDP": {
+      "count": 0.0,
+      "mean": NaN,
+      "std": NaN,
+      "min": NaN,
+      "25%": NaN,
+      "50%": NaN,
+      "75%": NaN,
+      "max": NaN
+    },
+    "FRSHTT": {
+      "count": 354.0,
+      "mean": 6781.497175141243,
+      "std": 18106.672060492627,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 10000.0,
+      "max": 100000.0
+    },
+    "temperature_c": {
+      "count": 354.0,
+      "mean": 27.72787193973635,
+      "std": 3.2717134446508984,
+      "min": 20.944444444444446,
+      "25%": 25.73611111111111,
+      "50%": 27.055555555555557,
+      "75%": 29.15277777777778,
+      "max": 37.0
+    },
+    "dew_point_c": {
+      "count": 354.0,
+      "mean": 18.44774011299435,
+      "std": 4.052990028338099,
+      "min": 6.055555555555555,
+      "25%": 15.333333333333334,
+      "50%": 19.52777777777778,
+      "75%": 21.944444444444446,
+      "max": 24.111111111111114
+    },
+    "temperature_max_c": {
+      "count": 354.0,
+      "mean": 33.09416195856873,
+      "std": 3.744029685700724,
+      "min": 23.88888888888889,
+      "25%": 30.61111111111111,
+      "50%": 32.22222222222222,
+      "75%": 35.0,
+      "max": 43.611111111111114
+    },
+    "temperature_min_c": {
+      "count": 354.0,
+      "mean": 22.406622724419336,
+      "std": 3.293876389256742,
+      "min": 10.0,
+      "25%": 20.72222222222222,
+      "50%": 23.000000000000004,
+      "75%": 24.000000000000004,
+      "max": 30.500000000000004
+    },
+    "sea_level_pressure_hpa": {
+      "count": 110.0,
+      "mean": 1007.5781818181819,
+      "std": 4.2728367952176045,
+      "min": 999.6,
+      "25%": 1004.6,
+      "50%": 1007.0,
+      "75%": 1010.6750000000001,
+      "max": 1017.1
+    },
+    "station_pressure_hpa": {
+      "count": 354.0,
+      "mean": 983.6771186440677,
+      "std": 24.29097482529716,
+      "min": 940.5,
+      "25%": 951.05,
+      "50%": 999.9,
+      "75%": 999.9,
+      "max": 999.9
+    },
+    "visibility_km": {
+      "count": 354.0,
+      "mean": 5.01033339661017,
+      "std": 0.75944057697686,
+      "min": 2.5749504000000005,
+      "25%": 4.5061632,
+      "50%": 4.988966400000001,
+      "75%": 5.4717696,
+      "max": 8.2076544
+    },
+    "wind_speed_ms": {
+      "count": 354.0,
+      "mean": 2.6258442474576276,
+      "std": 1.1376451811432768,
+      "min": 0.1028888,
+      "25%": 1.8519984,
+      "50%": 2.2635536000000003,
+      "75%": 3.2409972,
+      "max": 5.9675504
+    },
+    "wind_max_speed_ms": {
+      "count": 354.0,
+      "mean": 5.135284640677966,
+      "std": 1.6146436813007277,
+      "min": 0.514444,
+      "25%": 4.115552,
+      "50%": 4.5785516,
+      "75%": 6.173328,
+      "max": 10.28888
+    },
+    "wind_gust_ms": {
+      "count": 82.0,
+      "mean": 12.543023039024389,
+      "std": 1.989464782085056,
+      "min": 9.311436400000002,
+      "25%": 11.317768000000001,
+      "50%": 12.3981004,
+      "75%": 13.375544,
+      "max": 20.57776
+    },
+    "precipitation_mm": {
+      "count": 155.0,
+      "mean": 5.909187096774193,
+      "std": 13.095782237034657,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.508,
+      "75%": 5.08,
+      "max": 68.072
+    },
+    "snow_depth_mm": {
+      "count": 0.0,
+      "mean": NaN,
+      "std": NaN,
+      "min": NaN,
+      "25%": NaN,
+      "50%": NaN,
+      "75%": NaN,
+      "max": NaN
+    },
+    "relative_humidity_pct": {
+      "count": 354.0,
+      "mean": 59.71436876680969,
+      "std": 16.814567181059925,
+      "min": 18.533368561181085,
+      "25%": 48.00713200757667,
+      "50%": 61.643306401678245,
+      "75%": 73.40205940427924,
+      "max": 93.78328168296078
+    }
+  }
+}

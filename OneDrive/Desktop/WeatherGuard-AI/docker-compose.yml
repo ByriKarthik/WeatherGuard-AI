@@ -1,0 +1,9 @@
+services:
+  weatherguard-dashboard:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./models:/app/models:ro
+      - ./reports:/app/reports:ro
+      - ./data/processed_ghcnh:/app/data/processed_ghcnh:ro

@@ -1,0 +1,54 @@
+{
+  "seed": 42,
+  "epochs_requested": 20,
+  "epochs_completed": 20,
+  "batch_size": 64,
+  "shuffle": false,
+  "window_shape": [
+    48,
+    16
+  ],
+  "feature_names": [
+    "temperature_c",
+    "dew_point_c",
+    "relative_humidity_pct",
+    "wind_direction_sin",
+    "wind_direction_cos",
+    "altimeter_hpa",
+    "wind_speed_ms",
+    "visibility_km",
+    "temperature_c__missing",
+    "dew_point_c__missing",
+    "relative_humidity_pct__missing",
+    "wind_direction_sin__missing",
+    "wind_direction_cos__missing",
+    "altimeter_hpa__missing",
+    "wind_speed_ms__missing",
+    "visibility_km__missing"
+  ],
+  "latent_size": 32,
+  "loss": "mse",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "training_samples": 2483,
+  "validation_samples": 626,
+  "final_train_loss": 0.24990834295749664,
+  "final_validation_loss": 0.24170079827308655,
+  "best_validation_loss": 0.22927327454090118,
+  "threshold_quantile": 95.0,
+  "threshold": 0.34237197041511536,
+  "threshold_source": "normal_validation_reconstruction_errors",
+  "test_used_for_threshold": false,
+  "train_error_summary": {
+    "mean": 0.2491367608308792,
+    "median": 0.2454138994216919,
+    "maximum": 0.5223212242126465
+  },
+  "validation_error_summary": {
+    "mean": 0.22927327454090118,
+    "median": 0.21605759859085083,
+    "maximum": 0.5333799123764038
+  },
+  "model_path": "models\\lstm_autoencoder.keras",
+  "tensorboard_log_dir": "reports\\tensorboard"
+}
