@@ -1,3 +1,0 @@
-model,precision,recall,f1,false_positive_rate,confusion_matrix,pr_auc,roc_auc
-LSTM Autoencoder,0.4808510638297872,0.6420454545454546,0.5498783454987834,0.3465909090909091,"{'true_negative': 460, 'false_positive': 244, 'false_negative': 126, 'true_positive': 226}",0.6416058395907767,0.7167080965909092
-Isolation Forest,0.37890625,0.2755681818181818,0.3190789473684211,0.22585227272727273,"{'true_negative': 545, 'false_positive': 159, 'false_negative': 255, 'true_positive': 97}",0.4154143194543775,0.5503656056301653

@@ -1,7 +1,0 @@
-.git
-.venv
-.pytest_tmp
-__pycache__
-*.pyc
-*.log
-notebooks
